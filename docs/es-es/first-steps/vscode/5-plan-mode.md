@@ -1,35 +1,35 @@
 ---
 title: "Lección 5 - Planificar antes de editar"
-description: "Cambia Copilot Chat al modo Plan para que investigue el área de trabajo y proponga un enfoque antes de editar archivos."
+description: "Cambia Copilot Chat al modo de planificación para que investigue el área de trabajo y proponga un enfoque antes de editar archivos."
 authors:
   - jamesmontemagno
 lastUpdated: 2026-09-28
 ---
 
-El modo Plan investiga el área de trabajo y escribe un plan de implementación sin modificar los archivos.
+El modo de planificación investiga el área de trabajo y escribe un plan de implementación sin modificar los archivos.
 
 En esta lección:
 
-- cambiarás Copilot Chat de Agent a Plan.
+- cambiarás Copilot Chat del modo de agente al de planificación.
 - revisarás y perfeccionarás un plan propuesto.
-- volverás a Agent para implementar el plan.
+- volverás al modo Agente para implementar el plan.
 
 ## Acuerda el enfoque antes de modificar nada
 
 1. Abre Copilot Chat y utiliza el **menú desplegable de modos** situado encima del cuadro de entrada.
-2. Cambia de **Agent** a **Plan**.
+2. Cambia de **Agente** a **Planificación**.
 3. Describe la siguiente funcionalidad con este prompt y deja que Copilot investigue el área de trabajo:
 
    ```plaintext
-   Plan how to add a review screen that shows every question with the answer I chose. Investigate the existing quiz, list the changes you would make, call out accessibility and single-file risks, and stop before editing.
+   Planifica cómo añadir una pantalla de revisión que muestre todas las preguntas y la respuesta que elegí. Investiga el cuestionario existente, enumera los cambios que harías, señala los riesgos relacionados con la accesibilidad y la restricción de un solo archivo, y detente antes de editar.
    ```
 
-4. Lee el plan y solicita cambios; después, vuelve a **Agent** para implementarlo.
+4. Lee el plan y solicita cambios; después, vuelve al modo **Agente** para implementarlo.
 
 > [!TIP]
 > **Cuándo merece la pena el modo de planificación**
 >
-> Utiliza el modo Plan para cualquier tarea ambigua, transversal o costosa de deshacer. Corregir un mal enfoque cuesta menos antes de la primera modificación.
+> Utiliza el modo de planificación para cualquier tarea ambigua, transversal o costosa de deshacer. Corregir un mal enfoque cuesta menos antes de la primera modificación.
 
 ## Resumen y pasos siguientes
 

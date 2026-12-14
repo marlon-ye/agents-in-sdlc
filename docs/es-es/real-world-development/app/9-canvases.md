@@ -46,11 +46,11 @@ Empieza con el lienzo Database Explorer existente del proyecto. Utilizar un ejem
 1. Confirma que la solicitud de incorporación de cambios (PR) de filtrado está combinada y actualiza la rama `main` local.
 2. Vuelve a la aplicación GitHub Copilot y selecciona **Home screen**.
 3. Confirma que `tailspin-toys` es el repositorio seleccionado.
-4. Crea una sesión en un **new working tree** basado en la rama `main` actualizada y selecciona el modo **Interactive**.
+4. Crea una sesión en un **árbol de trabajo nuevo** basado en la rama `main` actualizada y selecciona el modo **Interactivo**.
 5. Pide a Copilot que prepare la base de datos local si es necesario y abra el lienzo existente sin modificarlo:
 
     ```plaintext
-    Set up the local database if needed, then open the repository's Database Explorer canvas. Do not change any files.
+    Si es necesario, configura la base de datos local y, después, abre el lienzo Database Explorer del repositorio. No cambies ningún archivo.
     ```
 
 6. En Database Explorer, examina las tablas disponibles y selecciona `games`.
@@ -74,9 +74,9 @@ Ahora crea otro tipo de superficie compartida. Al guardar el lienzo de clasifica
 1. En la misma sesión, introduce `/create-canvas` y describe el lienzo que quieres crear:
 
    ```plaintext
-   Create a Kanban triage canvas for this repo's open issues and save it under .github/extensions/. Highlight the three issues you'd prioritize and explain why, with the rest below. Include summaries and links.
+   Crea un lienzo Kanban de triaje para las incidencias abiertas de este repositorio y guárdalo en `.github/extensions/`. Destaca las tres incidencias que priorizarías y explica por qué; coloca las demás debajo. Incluye resúmenes y vínculos.
 
-   Give each card an "Add to current context" action that adds the issue details without starting work or changing the issue. Make it keyboard-accessible and open it so I can try it.
+   Añade a cada tarjeta una acción «Añadir al contexto actual» que incluya los detalles de la incidencia sin iniciar el trabajo ni modificarla. Haz que se pueda utilizar con el teclado y ábrelo para que pueda probarlo.
    ```
 
 Copilot crea la extensión del lienzo en `.github/extensions` y abre la superficie compartida en el panel derecho de la aplicación. La extensión generada es contenido ejecutable del repositorio, no solo un recurso visual, por lo que a continuación examinarás sus archivos y su comportamiento.

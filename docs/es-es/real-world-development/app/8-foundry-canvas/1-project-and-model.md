@@ -31,12 +31,12 @@ La configuración conecta la aplicación GitHub Copilot con Azure y mantiene uni
 1. Confirma que tienes una suscripción de Azure. Si necesitas una, las opciones disponibles incluyen una [suscripción gratuita de Azure con 200 $ de crédito][azure-free] o [Azure for Students con 100 $ de crédito][azure-students].
 2. Instala la [CLI de Azure][install-azure-cli] para tu sistema operativo y verifica la instalación con `az version`.
 3. Instala [Azure Developer CLI][install-azd] y verifica con `azd version` que esté instalada la versión 1.27.1 o posterior.
-4. Abre la aplicación GitHub Copilot, abre **Customize** y selecciona **Plugins**. Busca `microsoft-foundry` y selecciona **Install** para el complemento Microsoft Foundry, que incluye Canvas y las habilidades de Foundry.
+4. Abre la aplicación GitHub Copilot, abre **Personalizar** y selecciona **Complementos**. Busca `microsoft-foundry` y selecciona **Instalar** para el complemento Microsoft Foundry, que incluye Canvas y las habilidades de Foundry.
 
    ![Instalar el complemento Microsoft Foundry](../../../../_images/app-8-install-foundry-plugin.png)
 
-5. En **Customize**, selecciona **Plugins**, busca `azure` o selecciónalo en la lista **Featured** y, después, selecciona **Install** para el complemento Azure.
-6. Selecciona **Issues** en la barra lateral y, a continuación, busca y abre la incidencia titulada **Add a Backer Concierge assistant for catalog questions** en el repositorio de Tailspin Toys. Selecciona **New session** para iniciar una sesión vinculada a la incidencia en un worktree nuevo. Conserva este repositorio, esta rama del worktree y esta sesión de la incidencia durante los tres módulos.
+5. En **Personalizar**, selecciona **Complementos**, busca `azure` o selecciónalo en la lista **Destacados** y, después, selecciona **Instalar** para el complemento Azure.
+6. Selecciona **Incidencias** en la barra lateral y, a continuación, busca y abre la incidencia titulada **Add a Backer Concierge assistant for catalog questions** en el repositorio de Tailspin Toys. Selecciona **Nueva sesión** para iniciar una sesión vinculada a la incidencia en un árbol de trabajo nuevo. Conserva este repositorio, esta rama del árbol de trabajo y esta sesión de la incidencia durante los tres módulos.
 7. Escribe `/microsoft-foundry` y, después, `/azure` para confirmar que ambas habilidades están instaladas y disponibles; no envíes ninguna indicación todavía. Si un complemento no aparece de inmediato, reinicia la aplicación, vuelve a esta misma sesión de la incidencia y compruébalo de nuevo.
 
 ## Generar la exportación del catálogo
@@ -46,7 +46,7 @@ El repositorio de ejemplo incluye un script de exportación que proporciona al a
 8. En esta sesión del worktree vinculada a la incidencia, sustituye la indicación predeterminada `/fix-issue` del cuadro de indicaciones por:
 
    ```plaintext
-   Install the project dependencies, seed the database, then run the existing db:export script. Show me the command output and summarize the shape and grounding limits of db/catalog.json.
+   Instala las dependencias del proyecto, carga los datos iniciales en la base de datos y ejecuta el script existente `db:export`. Muéstrame la salida del comando y resume la estructura y los límites de fundamentación de `db/catalog.json`.
    ```
 
 9. Revisa la salida de los comandos. Copilot debería ejecutar el equivalente a:
@@ -92,7 +92,7 @@ Crear primero el proyecto y la implementación en el chat permite que Canvas se 
 13. En la misma sesión de la incidencia, introduce:
 
     ```plaintext
-    Use the Microsoft Foundry skill to create a resource group named rg-tailspin-toys and a Foundry project named tailspin-toys.
+    Usa la habilidad Microsoft Foundry para crear un grupo de recursos llamado `rg-tailspin-toys` y un proyecto de Foundry llamado `tailspin-toys`.
     ```
 
     ![Crear un proyecto de Foundry](../../../../_images/app-8-foundry-project-created.png)
@@ -100,7 +100,7 @@ Crear primero el proyecto y la implementación en el chat permite que Canvas se 
 14. Pide a Copilot que recomiende un modelo. Los criterios de aceptación de la incidencia ya están en el contexto porque la sesión se inició desde ella:
 
     ```plaintext
-    Use the Microsoft Foundry skill to recommend two or three current chat models in the tailspin-toys project that meet this issue's acceptance criteria. Explain the tradeoffs and wait for me to choose.
+    Usa la habilidad Microsoft Foundry para recomendar dos o tres modelos de chat actuales del proyecto `tailspin-toys` que cumplan los criterios de aceptación de esta incidencia. Explica las ventajas e inconvenientes y espera a que elija.
     ```
 
 15. Confirma que Copilot carga la habilidad `microsoft-foundry` y elige un modelo disponible según sus ventajas e inconvenientes. La guía de inicio rápido de agentes hospedados de Microsoft Foundry utiliza actualmente `gpt-5.4-mini`, pero la disponibilidad y la cuota varían según la región.
@@ -110,7 +110,7 @@ Crear primero el proyecto y la implementación en el chat permite que Canvas se 
 16. Pide a Copilot que implemente el modelo elegido y revisa el proyecto de destino y el coste antes de aprobarlo:
 
     ```plaintext
-    Deploy the model I selected to the tailspin-toys Foundry project, using the model name as the deployment name.
+    Implementa el modelo que he seleccionado en el proyecto de Foundry `tailspin-toys` y usa el nombre del modelo como nombre de la implementación.
     ```
 
 > [!TIP]
@@ -121,7 +121,7 @@ Crear primero el proyecto y la implementación en el chat permite que Canvas se 
 Esta comprobación verifica el proyecto y el modelo antes de que exista código del agente. Una comprobación básica del modelo no sustituye las pruebas del módulo 2 que verifican que el agente hospedado se basa en el catálogo.
 
 17. Selecciona **+**, después **Canvas** y, a continuación, **Microsoft Foundry (Preview)**.
-18. Abre el menú **More options** en la esquina superior derecha de Canvas y selecciona **Sign in**.
+18. Abre el menú **Más opciones** en la esquina superior derecha de Canvas y selecciona **Iniciar sesión**.
 19. Selecciona el proyecto de Foundry **tailspin-toys**. Expande **Models** y confirma que la implementación aparece con el nombre y el estado esperados.
 
     ![Validar el proyecto y el modelo en Canvas](../../../../_images/app-8-validate-project-model.png)

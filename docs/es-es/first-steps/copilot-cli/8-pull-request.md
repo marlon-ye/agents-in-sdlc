@@ -19,7 +19,7 @@ En esta lección:
 
 1. Ejecuta `/diff` para inspeccionar los archivos modificados por última vez.
 2. Pide a Copilot que cree una solicitud de incorporación de cambios desde la rama actual o ejecuta `/pr create`.
-3. Abre la pestaña **Pull requests** del panel lateral para comprobar el título, la descripción, los archivos y las comprobaciones de estado.
+3. Abre la pestaña **Solicitudes de incorporación de cambios** del panel lateral para comprobar el título, la descripción, los archivos y las comprobaciones de estado.
 4. Aplica los comentarios que requieran cambios, comprueba el resultado en el explorador y responde con lo que ha cambiado.
 5. Cuando la solicitud de incorporación de cambios esté lista, ejecuta `/pr agentmerge` para validarla y combinarla una vez que se hayan obtenido las confirmaciones necesarias y hayan pasado las comprobaciones.
 

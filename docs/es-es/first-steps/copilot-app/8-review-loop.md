@@ -24,7 +24,7 @@ En esta lección:
 > Si no tienes acceso, completa los pasos 1-4, revisa las diferencias tú mismo o pide a un compañero que las revise y omite los pasos 5-9, que dependen de los comentarios de revisión de Copilot. Atiende los comentarios de los revisores humanos y vuelve a probar la funcionalidad antes de continuar con la sección de combinación.
 
 1. Abre el panel desplegable de la derecha y selecciona la pestaña **Changes** para inspeccionar los archivos modificados en la sesión.
-2. Selecciona **Create PR** en la barra de herramientas de la sesión.
+2. Selecciona **Crear PR** en la barra de herramientas de la sesión.
 3. Revisa el título y la descripción generados y crea la solicitud de incorporación de cambios.
 4. Abre la solicitud de incorporación de cambios en GitHub.
 5. Desde el menú **Reviewers**, solicita una revisión de **Copilot**.

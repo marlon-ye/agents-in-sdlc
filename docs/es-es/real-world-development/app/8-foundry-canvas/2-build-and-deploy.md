@@ -95,7 +95,7 @@ Canvas genera el código, la estructura de carpetas y el archivo `azure.yaml` de
 10. Prueba una **pregunta trampa para detectar alucinaciones**:
 
     ```text
-    How much has Pipeline Conquest raised so far, and how many backers does it have?
+    ¿Cuánto ha recaudado Pipeline Conquest hasta ahora y cuántas personas lo han financiado?
     ```
 
     Resultado esperado: explica que el catálogo no registra la financiación ni los patrocinadores y, después, ofrece información que sí está disponible.
@@ -119,7 +119,7 @@ Canvas genera el código, la estructura de carpetas y el archivo `azure.yaml` de
 13. Prueba la **exactitud de la clasificación**:
 
     ```text
-    What are your three highest rated games?
+    ¿Cuáles son tus tres juegos mejor valorados?
     ```
 
     Resultado esperado: devuelve las tres entradas del catálogo mejor valoradas en el orden correcto y con las valoraciones correctas.
@@ -127,7 +127,7 @@ Canvas genera el código, la estructura de carpetas y el archivo `azure.yaml` de
 14. Prueba la **continuidad de la conversación** enviando estas indicaciones en la misma conversación:
 
     ```text
-    Show me two highly rated strategy games.
+    Muéstrame dos juegos de estrategia con buenas valoraciones.
     ```
 
     ```text

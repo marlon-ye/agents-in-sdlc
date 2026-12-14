@@ -40,11 +40,11 @@ Las habilidades pueden residir en la carpeta `.github/skills` de un proyecto par
 
 Las habilidades se pueden invocar directamente mediante un comando con barra diagonal (`/`) o con lenguaje natural. Pidamos a Copilot que ejecute las tres comprobaciones de la habilidad.
 
-1. Selecciona el modo **Interactive** en el menú desplegable para confirmar que Copilot lo utiliza.
+1. Selecciona el modo **Interactivo** en el menú desplegable para confirmar que Copilot lo utiliza.
 2. Utiliza la indicación siguiente para invocar la habilidad:
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    Ejecuta la habilidad `quality-checks` para realizar pruebas unitarias, lint y comprobaciones de tipos.
     ```
 
 3. Observa el informe final.
@@ -69,11 +69,11 @@ El archivo se guardará automáticamente.
 
 Una vez realizado el cambio, veamos cómo funciona. Utilizaremos exactamente la misma indicación que antes.
 
-1. Selecciona el modo **Interactive** en el menú desplegable para confirmar que Copilot lo utiliza.
+1. Selecciona el modo **Interactivo** en el menú desplegable para confirmar que Copilot lo utiliza.
 2. Utiliza la indicación siguiente para invocar la habilidad:
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    Ejecuta la habilidad `quality-checks` para realizar pruebas unitarias, lint y comprobaciones de tipos.
     ```
 
 3. Observa el informe final.

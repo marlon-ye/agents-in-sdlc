@@ -11,7 +11,7 @@ Pide al agente que sugiera mejoras concretas del producto, convierte esas ideas 
 En esta lección:
 
 - crearás tres incidencias bien delimitadas para Space Quiz.
-- explorarás el backlog en **Issues**.
+- explorarás el backlog en **Incidencias**.
 - iniciarás una sesión desde una incidencia en un nuevo árbol de trabajo.
 - revisarás las diferencias en la pestaña **Changes** y comprobarás la funcionalidad.
 
@@ -20,25 +20,25 @@ En esta lección:
 Envía el siguiente prompt:
 
 ```plaintext
-Review the space quiz and suggest three focused feature ideas that could each be completed in a short session. Create a separate GitHub issue for each idea with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
+Revisa el cuestionario espacial y sugiere tres ideas de funcionalidades concretas, cada una realizable en una sesión breve. Crea una incidencia de GitHub independiente por cada idea, con un título claro, una descripción centrada en el usuario y criterios de aceptación. No las implementes todavía.
 ```
 
-Abre **Issues**, revisa las tres incidencias y elige una que aporte un valor claro y tenga un alcance manejable.
+Abre **Incidencias**, revisa las tres incidencias y elige una que aporte un valor claro y tenga un alcance manejable.
 
-![Ilustración de la vista Issues de la aplicación Copilot. La barra lateral muestra New, Pull requests, Issues, Automations, Customize, More y el proyecto space-quiz. El área principal contiene las pestañas Assigned to me, Created by me, Mentioning me y Done, un cuadro de búsqueda, los filtros State y Assignee y una lista de tres incidencias abiertas en el repositorio space-quiz.](../../../_images/first-steps-app-issues.svg)
+![Ilustración de la vista Incidencias de la aplicación Copilot. La barra lateral muestra Nuevo, Solicitudes de incorporación de cambios, Incidencias, Automatizaciones, Personalizar, Más y el proyecto space-quiz. El área principal contiene las pestañas Asignadas a mí, Creadas por mí, Me mencionan y Hechas, un cuadro de búsqueda, los filtros Estado y Persona asignada y una lista de tres incidencias abiertas en el repositorio space-quiz.](../../../_images/first-steps-app-issues.svg)
 
-**Issues** reúne en la aplicación tus incidencias de GitHub de todos los repositorios, filtradas por **Assigned to me**, **Created by me**, **Mentioning me** y **Done**.
+**Incidencias** reúne en la aplicación tus incidencias de GitHub de todos los repositorios, filtradas por **Asignadas a mí**, **Creadas por mí**, **Me mencionan** y **Hechas**.
 
 ## Implementa una incidencia
 
-1. Abre la incidencia seleccionada desde **Issues**.
-2. Selecciona **New session**.
+1. Abre la incidencia seleccionada desde **Incidencias**.
+2. Selecciona **Nueva sesión**.
 3. Elige un **nuevo árbol de trabajo** cuando se te solicite.
-4. Utiliza el modo **Interactive** y el modelo que prefieras.
+4. Utiliza el modo **Interactivo** y el modelo que prefieras.
 5. Envía el siguiente prompt:
 
    ```plaintext
-   Implement this issue completely. Keep the single-file, dependency-free design, test the behavior in the integrated browser, and summarize the changes when finished.
+   Implementa esta incidencia por completo. Mantén el diseño de un solo archivo y sin dependencias, prueba el comportamiento en el navegador integrado y resume los cambios al terminar.
    ```
 
 El nuevo árbol de trabajo mantiene esta funcionalidad aislada de la rama predeterminada hasta que estés listo para revisarla y combinarla.

@@ -20,12 +20,12 @@ En esta lección:
 Envía el siguiente prompt:
 
 ```plaintext
-Review the space quiz and create three focused GitHub issues with clear titles, user-focused descriptions, and acceptance criteria. Do not implement them yet.
+Revisa el cuestionario espacial y crea tres incidencias concretas de GitHub, con títulos claros, descripciones centradas en el usuario y criterios de aceptación. No las implementes todavía.
 ```
 
 ## Trabaja en la primera incidencia en esta sesión
 
-1. Pulsa la tecla <kbd>Left arrow</kbd> para abrir el panel lateral y, después, pulsa <kbd>Tab</kbd> para desplazarte a la pestaña **Issues**.
+1. Pulsa la tecla <kbd>Flecha izquierda</kbd> para abrir el panel lateral y, después, pulsa <kbd>Tab</kbd> para desplazarte a la pestaña **Incidencias**.
 2. Resalta la primera incidencia y pulsa <kbd>c</kbd> para añadirla al chat como contexto. Para leer primero la incidencia completa, pulsa <kbd>Enter</kbd> en su lugar.
 3. Pide al agente que implemente la incidencia.
 
@@ -43,7 +43,7 @@ El proyecto está publicado, así que hay una versión cuyo funcionamiento has c
 
 ## Trabaja en la segunda incidencia en paralelo
 
-1. Abre de nuevo el panel lateral y cambia a la pestaña **Sessions**.
+1. Abre de nuevo el panel lateral y cambia a la pestaña **Sesiones**.
 2. Inicia otra sesión para la segunda incidencia sin perder la primera.
 3. En la nueva sesión, ejecuta `/worktree` para que disponga de un árbol de trabajo aislado en lugar de crear una rama en la misma carpeta. Ahora ambas sesiones pueden ejecutarse a la vez sin interferir entre sí.
 4. Añade la segunda incidencia a esa sesión con <kbd>c</kbd>.

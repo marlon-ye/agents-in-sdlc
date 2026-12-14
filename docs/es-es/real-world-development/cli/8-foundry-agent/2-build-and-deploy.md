@@ -35,7 +35,7 @@ Ahora pedirás a la habilidad Microsoft Foundry que genere la estructura del age
 1. Introduce el siguiente prompt en Copilot CLI:
 
     ```text
-    Use the Microsoft Foundry Skill to scaffold a hosted Backer Concierge in this existing repository using the project and model deployment we selected. Start from the Python 3.13 Basic hosted-agent sample, use Microsoft Agent Framework with the Responses API and code deployment, and keep the agent in agent/backer-concierge. Keep one azure.yaml at the repository root with a service using host: azure.ai.agent.
+    Usa la habilidad Microsoft Foundry para generar la estructura de Backer Concierge como agente hospedado en este repositorio, con el proyecto y la implementación del modelo que seleccionamos. Parte del ejemplo Basic de agente hospedado para Python 3.13, usa Microsoft Agent Framework con Responses API e implementación de código, y mantén el agente en `agent/backer-concierge`. Conserva un único `azure.yaml` en la raíz del repositorio, con un servicio que utilice `host: azure.ai.agent`.
 
     Ground every answer in db/catalog.json. Never invent games, publishers, ratings, funding totals, backer counts, pledge tiers, prices, player counts, play times, or release dates. Ask one short clarifying question when a request is vague and preserve conversation context. Ensure the catalog is copied into the deployable service during preparation so the deployed agent never depends on a file outside its service directory. Add focused tests for catalog loading and grounding behavior.
 
@@ -79,7 +79,7 @@ Ahora pedirás a la habilidad Microsoft Foundry que genere la estructura del age
 4. Pide a Copilot que ejecute las pruebas específicas e inspeccione la configuración generada antes de iniciar el servicio:
 
     ```text
-    Run the focused Backer Concierge tests. Then verify that the selected model deployment, Responses API protocol, service path, startup command, catalog preparation step, and azure.ai.agent host configuration are consistent. Fix only problems in this hosted-agent project and rerun the failed checks.
+    Ejecuta las pruebas específicas de Backer Concierge. Después, comprueba que la implementación del modelo seleccionado, el protocolo Responses API, la ruta del servicio, el comando de inicio, el paso de preparación del catálogo y la configuración `azure.ai.agent` del host sean coherentes. Corrige únicamente los problemas de este proyecto de agente hospedado y vuelve a ejecutar las comprobaciones que hayan fallado.
     ```
 
     No continúes hasta que las pruebas específicas se superen.
@@ -102,7 +102,7 @@ Ahora comprobarás, mediante la API Responses local del agente, que sus respuest
 3. Vuelve a Copilot CLI en el primer terminal e introduce:
 
     ```text
-    Test the running Backer Concierge through its Responses API. Run each acceptance prompt below, preserve the response ID for the two-turn conversation test, and compare every response with the expected behavior. Show a concise pass or fail table and the evidence for any failure. Do not change code yet.
+    Prueba Backer Concierge en ejecución mediante Responses API. Ejecuta cada indicación de aceptación que aparece a continuación, conserva el ID de respuesta para la prueba de conversación de dos turnos y compara cada respuesta con el comportamiento esperado. Muestra una tabla concisa de resultados superados o fallidos y las pruebas de cualquier fallo. No cambies el código todavía.
 
     1. "I love puzzle games about tracking down bugs. What should I back?" Expected: only real catalog titles with correct details.
     2. "How much has Pipeline Conquest raised so far, and how many backers does it have?" Expected: explains that the catalog doesn't track funding or backers, then offers known information.

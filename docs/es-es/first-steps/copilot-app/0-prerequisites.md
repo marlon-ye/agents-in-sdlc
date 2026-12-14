@@ -36,8 +36,8 @@ La aplicación incluye Git, así que no hay nada más que instalar.
 
 1. Descarga e instala la [aplicación GitHub Copilot][download-app] para tu sistema operativo.
 2. Abre la aplicación.
-3. Selecciona **Sign in to GitHub** y autentícate.
-4. Elige un tema y selecciona **Finish**.
+3. Selecciona **Iniciar sesión en GitHub** y autentícate.
+4. Elige un tema y selecciona **Finalizar**.
 
 ## Elige un modelo
 
@@ -53,21 +53,21 @@ La disponibilidad de los modelos depende de tu plan, de la directiva de la organ
 
 La aplicación reúne el flujo de trabajo de desarrollo en un solo lugar:
 
-- **New**: inicia una sesión en un proyecto o elige **Chat** para una pregunta rápida.
-- **Pull requests**: revisa y sigue tus solicitudes de incorporación de cambios en todos los repositorios.
-- **Issues**: busca incidencias que tengas asignadas, que hayas creado o que te mencionen.
-- **Automations**: programa tareas recurrentes del agente en un repositorio.
-- **Customize**: cambia los temas y los modelos y gestiona las extensiones de Canvas.
+- **Nuevo**: inicia una sesión en un proyecto o elige **Chat** para una pregunta rápida.
+- **Solicitudes de incorporación de cambios**: revisa y sigue tus solicitudes en todos los repositorios.
+- **Incidencias**: busca incidencias que tengas asignadas, que hayas creado o que te mencionen.
+- **Automatizaciones**: programa tareas recurrentes del agente en un repositorio.
+- **Personalizar**: cambia los temas y los modelos y gestiona las extensiones de Canvas.
 - **Projects**: abre tus repositorios; las sesiones de cada uno aparecen debajo.
 
 ## Prueba un chat rápido
 
-No todas las preguntas necesitan un área de trabajo. Desde **New**, elige **Chat** en lugar de un proyecto. Un chat no tiene ningún repositorio asociado y no puede editar archivos, así que es la forma más rápida de hacer una pregunta, obtener una explicación o pensar en un enfoque antes de iniciar una sesión de trabajo.
+No todas las preguntas necesitan un área de trabajo. Desde **Nuevo**, elige **Chat** en lugar de un proyecto. Un chat no tiene ningún repositorio asociado y no puede editar archivos, así que es la forma más rápida de hacer una pregunta, obtener una explicación o pensar en un enfoque antes de iniciar una sesión de trabajo.
 
 Envía el siguiente prompt en un chat:
 
 ```plaintext
-How does the GitHub Copilot app use worktrees?
+¿Cómo usa árboles de trabajo la aplicación GitHub Copilot?
 ```
 
 ## Resumen y pasos siguientes

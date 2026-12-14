@@ -20,15 +20,15 @@ En esta lección:
 
 Las automatizaciones ejecutan el mismo prompt según una programación, cada una en su propia sesión, así que ninguna altera tu trabajo. Puedes filtrar por **All**, **Local** o **Cloud** y ejecutar cualquier automatización cuando lo necesites.
 
-1. Abre **Automations**.
+1. Abre **Automatizaciones**.
 2. Elige la plantilla para una nueva automatización semanal.
 3. Introduce el siguiente prompt:
 
    ```plaintext
-   Review the latest GitHub issues created and still open in the last week, and provide a summary table ranked by severity and priority.
+   Revisa las incidencias de GitHub más recientes, creadas y todavía abiertas durante la última semana, y presenta una tabla resumen ordenada por gravedad y prioridad.
    ```
 
-4. Establece el modo de sesión en **Autopilot**.
+4. Establece el modo de sesión en **Piloto automático**.
 5. Establece el modelo en **Auto**.
 6. Selecciona el proyecto `space-quiz`.
 7. Abre el menú desplegable **Create** y selecciona **Create and run**.

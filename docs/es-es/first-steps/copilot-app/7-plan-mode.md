@@ -1,37 +1,37 @@
 ---
 title: "Lección 7 - Planificar antes de editar"
-description: "Utiliza el modo Plan en una segunda incidencia para que el agente investigue el proyecto y proponga un enfoque antes de modificar archivos."
+description: "Utiliza el modo de planificación en una segunda incidencia para que el agente investigue el proyecto y proponga un enfoque antes de modificar archivos."
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-05
 ---
 
-No todas las incidencias deben empezar con modificaciones. El modo Plan investiga el proyecto, propone un enfoque y espera tu aprobación antes de cambiar el código.
+No todas las incidencias deben empezar con modificaciones. El modo de planificación investiga el proyecto, propone un enfoque y espera tu aprobación antes de cambiar el código.
 
 En esta lección:
 
-- iniciarás una sesión para una segunda incidencia en el modo Plan.
+- iniciarás una sesión para una segunda incidencia en el modo de planificación.
 - revisarás y perfeccionarás el plan propuesto por el agente.
 - aprobarás el plan y elegirás cómo continúa la sesión.
 
 ## Acuerda el enfoque antes de cambiar el código
 
-1. Abre una **segunda incidencia** desde **Issues** y selecciona **New session**.
-2. En la configuración de la sesión, elige **Plan** en lugar de **Interactive** o **Autopilot**.
+1. Abre una **segunda incidencia** desde **Incidencias** y selecciona **Nueva sesión**.
+2. En la configuración de la sesión, elige **Planificación** en lugar de **Interactivo** o **Piloto automático**.
 3. Envía el siguiente prompt y deja que el agente investigue sin modificar archivos:
 
    ```plaintext
-   Plan how to implement this issue. Investigate the existing quiz, list the files you would change, call out risks to accessibility and the single-file constraint, and stop before making any edits.
+   Planifica cómo implementar esta incidencia. Investiga el cuestionario existente, enumera los archivos que cambiarías, señala los riesgos relacionados con la accesibilidad y la restricción de un solo archivo, y detente antes de editar.
    ```
 
 4. Lee el plan propuesto y solicita cambios si falta algo.
 5. Aprueba el plan.
-6. Cuando se te solicite, elige si la sesión continúa en modo **Interactive** o **Autopilot**.
+6. Cuando se te solicite, elige si la sesión continúa en modo **Interactivo** o **Piloto automático**.
 
 > [!TIP]
-> **Cuándo merece la pena el modo Plan**
+> **Cuándo merece la pena el modo de planificación**
 >
-> Utiliza el modo Plan para cualquier tarea ambigua, transversal o costosa de deshacer. Corregir un mal enfoque cuesta menos antes de la primera modificación.
+> Utiliza el modo de planificación para cualquier tarea ambigua, transversal o costosa de deshacer. Corregir un mal enfoque cuesta menos antes de la primera modificación.
 
 ## Resumen y pasos siguientes
 

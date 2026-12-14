@@ -16,7 +16,7 @@ En esta lección:
 
 ## Habilita GitHub MCP
 
-1. Abre **Settings** de VS Code y habilita el servidor integrado **GitHub MCP**, si tu versión lo incluye.
+1. Abre **Configuración** de VS Code y habilita el servidor integrado **GitHub MCP**, si tu versión lo incluye.
 2. En caso contrario, instala un servidor MCP de GitHub de confianza mediante el [flujo de configuración de servidores MCP][mcp-servers].
 3. Revisa las herramientas y los permisos que solicita el servidor antes de aprobarlo.
 4. Confirma que las herramientas de GitHub aparecen en el selector de herramientas de Copilot Chat.

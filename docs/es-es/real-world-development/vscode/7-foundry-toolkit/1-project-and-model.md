@@ -29,7 +29,7 @@ El kit de herramientas integra en VS Code la exploración de modelos, la impleme
 > Foundry Toolkit y los agentes hospedados están en versión preliminar pública. Este módulo crea recursos de Azure facturables. Confirma los permisos de la suscripción, la región, la cuota y el coste estimado antes de aprobar su creación. Puedes [eliminar los recursos][cleanup] aunque pares antes de crear un agente.
 
 1. Confirma que tienes acceso a una suscripción de Azure. Las [cuentas gratuitas de Azure con 200 dólares de crédito][azure-free] y [Azure for Students con 100 dólares de crédito][azure-students] son opciones sujetas a sus requisitos de acceso y límites de servicio.
-2. En VS Code, selecciona **Extensions** en la barra de actividades, busca **Foundry Toolkit** y selecciona **Install**. Su icono aparece en la barra de actividades.
+2. En VS Code, selecciona **Extensiones** en la barra de actividades, busca **Foundry Toolkit** y selecciona **Instalar**. Su icono aparece en la barra de actividades.
 3. Selecciona el icono **Azure**, selecciona **Sign in to Azure…** y elige la suscripción para el proyecto de Foundry. Una vez autenticado el kit de herramientas, Copilot puede utilizar la [habilidad de Microsoft Foundry][foundry-skill] para preparar recursos mediante una conversación.
 4. En el área de trabajo de Tailspin Toys, abre **Terminal** > **New Terminal**, o pulsa <kbd>Control</kbd>+<kbd>\`</kbd> (Mac) o <kbd>Ctrl</kbd>+<kbd>\`</kbd> (Windows/Linux). Confirma que el trabajo anterior está confirmado mediante commits y enviado al repositorio remoto y, a continuación, crea la rama de funcionalidad:
 
@@ -39,10 +39,10 @@ El kit de herramientas integra en VS Code la exploración de modelos, la impleme
    git checkout -b foundry-agent-vscode
    ```
 
-5. Abre un nuevo chat de Copilot en modo **Agent** y pide:
+5. Abre un nuevo chat de Copilot en modo **Agente** y pide:
 
    ```text
-   Show me the open issue about a Backer Concierge assistant and summarize its acceptance criteria.
+   Muéstrame la incidencia abierta sobre el asistente Backer Concierge y resume sus criterios de aceptación.
    ```
 
 6. Confirma que Copilot muestra **Add a Backer Concierge assistant for catalog questions**. Los criterios de aceptación exigen respuestas fundamentadas en los datos, ausencia de cifras de financiación inventadas, una pregunta aclaratoria y una interfaz accesible con cobertura de pruebas de extremo a extremo.
